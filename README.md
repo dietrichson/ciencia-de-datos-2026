@@ -22,4 +22,4 @@ Métodos cuantitativos: <https://dietrichson.github.io/metodos_cuantitativos_2/>
 
 ## Presentaciones
 
-[Índice de presentaciones](https://dietrichson.github.io/ciencia-de-datos-2026/docs/)
+[Índice de presentaciones](https://dietrichson.github.io/ciencia-de-datos-2026/)
